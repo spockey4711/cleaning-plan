@@ -5,13 +5,13 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-# Pfad ggf. anpassen (hier: im Home des Users yannik):
-WorkingDirectory=/home/yannik/cleaning-plan
+# Pfad ggf. anpassen (hier: /opt/cleaning-plan, gehört User yannik):
+WorkingDirectory=/opt/cleaning-plan
 ExecStart=/usr/bin/node dist/index.js
 Restart=always
 RestartSec=5
 # .env wird von der App selbst über dotenv geladen (liegt im WorkingDirectory).
-# Alternativ hier setzen: EnvironmentFile=/home/yannik/cleaning-plan/.env
+# Alternativ hier setzen: EnvironmentFile=/opt/cleaning-plan/.env
 User=yannik
 Group=yannik
 
